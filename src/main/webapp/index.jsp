@@ -10,8 +10,8 @@
     <label for="psw"><b>Password</b></label>
     <input type="password" placeholder="Enter Password" name="psw" id="psw" required
 
-    <label for="Username"><b>Email</b></label>
-    <input type="text" placeholder="Enter Username" name="Username" id="Username" required>>
+    <label for="fathername"><b>fathername</b></label>
+    <input type="text" placeholder="father name" name="father name" id="father name" required>>
 
     <label for="psw-repeat"><b>Repeat Password</b></label>
     <input type="password" placeholder="Repeat Password" name="psw-repeat" id="psw-repeat" required>
