@@ -12,6 +12,9 @@
 
     <label for="fathername"><b>fathername</b></label>
     <input type="text" placeholder="father name" name="father name" id="father name" required>>
+    
+    <label for="Mothername"><b>fathername</b></label>
+    <input type="text" placeholder="Mother name" name="Mother name" id="Mother name" required>>
 
 
     <label for="psw-repeat"><b>Repeat Password</b></label>
